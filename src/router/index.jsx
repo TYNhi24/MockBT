@@ -3,6 +3,8 @@ import MainLayout from "../layouts/MainLayout";
 import Home from "../pages/Home";
 import About from "../pages/About";
 import ProductDetails from "../pages/ProductDetails";
+import Blog from "../pages/blog/Blog";
+import PostDetail from "../pages/blog/PostDetail";
 
 export default function Router() {
   return (
@@ -11,6 +13,9 @@ export default function Router() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/home/:id" element={<ProductDetails />} />
+        <Route path="/blog" element={<Blog />} />
+
+        <Route path="/posts/:id" element={<PostDetail />} />
       </Route>
     </Routes>
   );
