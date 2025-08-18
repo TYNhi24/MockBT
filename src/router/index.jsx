@@ -5,6 +5,7 @@ import About from "../pages/About";
 import ProductDetails from "../pages/ProductDetails";
 import Blog from "../pages/blog/Blog";
 import PostDetail from "../pages/blog/PostDetail";
+import User from "../pages/User";
 
 export default function Router() {
   return (
@@ -16,6 +17,7 @@ export default function Router() {
         <Route path="/blog" element={<Blog />} />
 
         <Route path="/posts/:id" element={<PostDetail />} />
+        <Route path="/contact" element={<User />} />
       </Route>
     </Routes>
   );
